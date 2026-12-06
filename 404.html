@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="refresh" content="0; url=https://www.slejska.eu/lebenslauf/">
+  <link rel="canonical" href="https://www.slejska.eu/lebenslauf/">
+  <title>Redirecting to www.slejska.eu</title>
+  <script>
+    (function () {
+      var path = window.location.pathname || '/';
+      if (path.charAt(0) !== '/') {
+        path = '/' + path;
+      }
+      var suffix = window.location.search + window.location.hash;
+      var target;
+      if (path === '/gaplingo' || path.indexOf('/gaplingo/') === 0 ||
+          path === '/lebenslauf' || path.indexOf('/lebenslauf/') === 0) {
+        target = 'https://www.slejska.eu' + path + suffix;
+      } else {
+        target = 'https://www.slejska.eu/lebenslauf' + path + suffix;
+      }
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>This site has moved. Visit <a href="https://www.slejska.eu/lebenslauf/">www.slejska.eu/lebenslauf/</a> or <a href="https://www.slejska.eu/gaplingo/">www.slejska.eu/gaplingo/</a>.</p>
+</body>
+</html>
